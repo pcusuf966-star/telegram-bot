@@ -1,1 +1,1 @@
-worker: python bot11.py 
+worker: python w1ndybot.py
